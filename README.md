@@ -1,16 +1,70 @@
-# React + Vite
+# StudyBuddy 📚
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+StudyBuddy is a student study app built with React, Vite, and Material UI. It helps students organize notes, create flashcards, practise quizzes, and review mistakes.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Dashboard:** View saved notes and quiz mistakes.
+- **My Notes:** Write and save notes by subject.
+- **Flashcards:** Turn saved notes into simple flashcards.
+- **Quiz:** Practise questions generated from saved notes.
+- **Review Mistakes:** Revisit incorrect answers.
+- **Local Storage:** Keep saved notes and mistakes in the browser.
+- **Progressive Web App (PWA):** Install StudyBuddy as an app using a supported browser.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- Material UI (MUI)
+- React Router
+- JavaScript
+- Wikipedia Search API
+- Local Storage
+- Service Worker and Web App Manifest
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+To run StudyBuddy locally:
+
+1. Clone this repository.
+2. Open the project folder in a terminal.
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal.
+
+To create a production build:
+
+```bash
+npm run build
+```
+
+## API Used
+
+StudyBuddy uses the Wikipedia MediaWiki Search API:
+
+`https://en.wikipedia.org/w/api.php`
+
+The app uses `fetch()` to search for topics and displays a search excerpt. It handles loading, errors, empty input, and no search results.
+
+## Data Storage
+
+Notes and quiz mistakes are saved in the browser using Local Storage. This means the saved data belongs to the browser and device being used.
+
+## Deployment
+
+The app is deployed using Netlify and its source code is hosted on GitHub.
+
+## Author
+
+Created as a React final project.
