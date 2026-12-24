@@ -1,0 +1,24 @@
+
+{
+  "name": "StudyBuddy",
+  "short_name": "StudyBuddy",
+  "description": "Your personal study and learning companion",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1976d2",
+ "icons": [
+  {
+    "src": "/studybuddy-icon.svg",
+    "sizes": "any",
+    "type": "image/svg+xml",
+    "purpose": "any"
+  },
+  {
+    "src": "/favicon.svg",
+    "sizes": "any",
+    "type": "image/svg+xml",
+    "purpose": "any"
+  }
+]
+}
